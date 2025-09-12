@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+</html><!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="utf-8"/>
+        <title> Formulário  </title>
+        <link rel="stylesheet" type="text/css" href="style.css">
+        <style>
+            
+            body {
+                background-color: rgb(255, 255, 255);
+            }
+            label{
+                font-weight: bold;
+            }
+        </style>
+        <!--css interno-->
+    </head>
+    <body>
+        <!--<h2 styler="color:pink">formulário-->     
+
+        <div class="caixa">
+
+            <h2>Formulário De Contato</h2> 
+
+            <form>
+                <label for="nome">Nome</label>
+                <input type="text" placeholder="digite o seu nome:" name="nome"/>
+                
+                <label for="Telefone">Telefone</label>
+                <input type="text" placeholder="digite o seu telefone:" pattern="[0-9]{3}-[0-9]{3}">
+
+                <label for="email">Email</label>
+                <input type="email" placeholder="digite o seu email:" name="email"/>
+
+                <label for="Data">Data</label>
+                <input type="date" id="data"
+
+                <label for="Mensagem">Mensagem</label>
+                <textarea nome="Mensagem" role="4" placeholder="digite sua mensagem"></textarea>
+
+                <button type="submit">Enviar</button>
+            </form>
+        </div>
+    </body>
+</html>
